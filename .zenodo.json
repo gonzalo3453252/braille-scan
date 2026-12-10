@@ -1,0 +1,15 @@
+{
+  "title": "Braille Scan: software, pesos y reproducción del estudio",
+  "description": "Versión reproducible de Braille Scan para reconocer secuencias de celdas braille. Contiene el código Android 1.9.1, los cuadernos de entrenamiento, pesos PyTorch y ONNX verificados, configuraciones y scripts para reconstruir las tablas y figuras a partir de los resultados archivados.",
+  "upload_type": "software",
+  "creators": [
+    {"name": "Calero Falcon, Gonzalo Manuel"},
+    {"name": "Huanacuni Gomez, Jean Carlos"}
+  ],
+  "license": "agpl-3.0-only",
+  "version": "1.9.1-repro.1",
+  "keywords": ["braille", "OCR", "Android", "accesibilidad", "reproducibilidad"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.25067034", "relation": "isSupplementedBy", "resource_type": "dataset"}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "config": {
+    "seed": 2026,
+    "tam": 768,
+    "solape": 0.25,
+    "conf": 0.23,
+    "epocas_detector": 100,
+    "epocas_patrones": 24,
+    "batch_detector": 8,
+    "batch_cnn": 128,
+    "workers": 2,
+    "paciencia_detector": 20,
+    "device_yolo": 0,
+    "device_torch": "cuda:0",
+    "max_recortes": 35000,
+    "max_recortes_val": 5000,
+    "modo_celda": "puntos"
+  },
+  "huella_datos": "de0fcfe8ffa3a69f5de34c7ff166bfa8456778c7dda0cce9c91d910677131354"
+}

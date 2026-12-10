@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "tam": 768,
+  "solape": 0.25,
+  "conf": 0.6,
+  "epocas_detector": 100,
+  "epocas_patrones": 24,
+  "batch_detector": 8,
+  "batch_cnn": 128,
+  "workers": 2,
+  "paciencia_detector": 20,
+  "device_yolo": 0,
+  "device_torch": "cuda:0",
+  "max_recortes": 35000,
+  "max_recortes_val": 5000,
+  "modo_celda": "puntos",
+  "umbrales_puntos": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+  ]
+}

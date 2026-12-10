@@ -1,0 +1,12 @@
+Conjunto o condición,n,Celdas localizadas (%),Error completo (%),Error con cajas (%),Sin lectura (n)
+Controlado,216,"2,46","97,56","7,84",123
+Referencia,36,"0,57","99,13","3,31",21
+Luz lateral,36,"9,79","91,80","2,46",0
+Luz baja,36,"0,00","100,00","3,62",36
+Desenfoque,36,"0,00","100,00","27,04",36
+Perspectiva,36,"2,85","97,21","2,69",21
+Compresión,36,"1,57","97,23","7,91",9
+Estrés,54,"67,84","36,19","24,60",9
+Luz lateral combinada,18,"99,66","2,46","6,34",0
+Sombra combinada,18,"99,52","9,54","3,83",0
+Desenfoque combinado,18,"4,33","96,56","63,63",9

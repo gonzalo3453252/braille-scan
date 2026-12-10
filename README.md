@@ -23,4 +23,8 @@ El ensayo completo corresponde a la APK 1.9, con 50 fotos de Angelina y 60 imág
 
 ## Licencias y versión pública
 
-Los avisos de proveedores se conservan junto al código que los usa. La licencia del software propio y el permiso de distribución de los pesos están pendientes de confirmación de los autores. La compilación autónoma requiere los recursos del manifiesto.
+La versión de software **1.9.1-repro.1** publica bajo **AGPL-3.0-only** el código propio y los pesos. Los avisos de los componentes de terceros se conservan junto al código que los usa. El conjunto sintético se distribuye por su DOI con licencia CC BY 4.0. La compilación autónoma requiere además los recursos de voz y traducción del manifiesto.
+
+- [Pesos del estudio y del lector Android](estudio/modelos/README.md)
+- [Scripts y datos numéricos de las tablas y figuras](estudio/reproduccion/README.md)
+- [Texto íntegro de la licencia GNU AGPL 3.0](LICENSE)

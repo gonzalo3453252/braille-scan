@@ -1,0 +1,9 @@
+umbral_CER_pct,particion,paginas,grupos,superan_umbral,en_o_debajo
+3,validacion,48,25,21,27
+3,prueba_archivada,50,50,41,9
+5,validacion,48,25,12,36
+5,prueba_archivada,50,50,33,17
+10,validacion,48,25,4,44
+10,prueba_archivada,50,50,23,27
+15,validacion,48,25,1,47
+15,prueba_archivada,50,50,21,29

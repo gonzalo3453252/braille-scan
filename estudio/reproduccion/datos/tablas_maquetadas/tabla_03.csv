@@ -1,0 +1,10 @@
+Conjunto,Configuración,Casos,Error micro (%),Error macro (%),Celdas detectadas (%)
+Angelina,Solo Angelina,50,"20,86","23,13","80,38"
+Angelina,Combinado,50,"21,40","24,14","76,15"
+Angelina,Combinado ajustado,50,"20,67","22,95","76,82"
+DSBI,Solo Angelina,133,"95,19","95,29","3,92"
+DSBI,Combinado,133,"99,97","99,97","0,03"
+DSBI,Combinado ajustado,133,"97,12","97,34","2,58"
+Iberoamericano,Solo Angelina,437,"100,00","100,00","0,00"
+Iberoamericano,Combinado,437,"97,03","97,03","4,58"
+Iberoamericano,Combinado ajustado,437,"89,02","89,02","16,93"

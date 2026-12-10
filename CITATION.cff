@@ -2,7 +2,9 @@ cff-version: 1.2.0
 message: "Si usas Braille Scan, cita esta versión del software."
 title: "Braille Scan"
 type: software
-version: "1.9.1"
+version: "1.9.1-repro.1"
+license: AGPL-3.0-only
+repository-code: "https://github.com/gonzalo3453252/braille-scan"
 authors:
   - family-names: "Calero Falcon"
     given-names: "Gonzalo Manuel"

@@ -1,0 +1,8 @@
+Estudio,Entrada o unidad,Resultado o alcance pertinente
+"Li et al. (2018, 2020)",Página escaneada a doble cara,Corpus DSBI y segmentación de celdas con aprendizaje auxiliar.
+Ovodov (2021),Fotografías y escaneos,Detección de celdas y evaluación por carácter.
+Kausar et al. (2021) y Elaraby et al. (2024),Carácter o celda,"Kausar et al. obtuvieron 95,2 % de exactitud en inglés y 98,3 % en chino. Elaraby et al. evaluaron un ensamble."
+Asfaw et al. (2024) y Sun et al. (2026),Renglón o transcripción,"Asfaw et al.: 7,81 % de CER en renglones de prueba en amárico. Sun et al.: decodificación de documentos chinos."
+Fuentes-García et al. (2026) y Suraj et al. (2026),Aplicación de lectura,"Braille AI traduce braille español de forma bidireccional. BRAINS obtuvo 96,16 % de exactitud al clasificar caracteres."
+Janrao et al. (2025),Clasificación de celdas,"DenseNet obtuvo 96,47 % de exactitud y F1 de 0,9666."
+Braille Scan,Secuencia y página,Error de secuencia por conjunto y riesgo retrospectivo por página en Angelina.

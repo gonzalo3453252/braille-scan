@@ -1,0 +1,128 @@
+[
+  {
+    "archivo": "estudio/V1_Angelina_seed42/best.pt",
+    "sha256": "ef6da543979c466249f09aef50a44b350a2b6e6e7ff16cc53443b1b05775c3f0",
+    "bytes": 6278826,
+    "licencia": "AGPL-3.0-only",
+    "procedencia": "V1_Angelina_seed42, detector YOLOv8"
+  },
+  {
+    "archivo": "estudio/V1_Angelina_seed42/patrones.pt",
+    "sha256": "6e5aae955a6df235fb79f7c1459435ad52ce68d4cd0861e80f53f98ee700c751",
+    "bytes": 756599,
+    "licencia": "AGPL-3.0-only",
+    "procedencia": "V1_Angelina_seed42, clasificador de seis puntos"
+  },
+  {
+    "archivo": "estudio/V1_Angelina_seed123/best.pt",
+    "sha256": "e5561d2a309aa55365e8eeb2aa7d15272a6170bf957d104915ce299108de7d9e",
+    "bytes": 6275626,
+    "licencia": "AGPL-3.0-only",
+    "procedencia": "V1_Angelina_seed123, detector YOLOv8"
+  },
+  {
+    "archivo": "estudio/V1_Angelina_seed123/patrones.pt",
+    "sha256": "40eda013ab78614fe4dff5529b468d8f4c3e31e8e5f174d95857fbfa73165442",
+    "bytes": 756599,
+    "licencia": "AGPL-3.0-only",
+    "procedencia": "V1_Angelina_seed123, clasificador de seis puntos"
+  },
+  {
+    "archivo": "estudio/V1_Angelina_seed2026/best.pt",
+    "sha256": "4b4c270fff86576af1b6969054fb078b77117f2b7634f4302d66d20e59dc0c9b",
+    "bytes": 6274730,
+    "licencia": "AGPL-3.0-only",
+    "procedencia": "V1_Angelina_seed2026, detector YOLOv8"
+  },
+  {
+    "archivo": "estudio/V1_Angelina_seed2026/patrones.pt",
+    "sha256": "d82ec3acf4b96d7f573c2c2b347d3f09e2bcfee83505d3de5485d61dbdd49ea6",
+    "bytes": 756599,
+    "licencia": "AGPL-3.0-only",
+    "procedencia": "V1_Angelina_seed2026, clasificador de seis puntos"
+  },
+  {
+    "archivo": "estudio/V3_E5_Visual_Compatible_seed42/best.pt",
+    "sha256": "3232f22e13a874250f90bd112aed2d83f999e60162d4ce9be4848e85dea900aa",
+    "bytes": 6274602,
+    "licencia": "AGPL-3.0-only",
+    "procedencia": "V3_E5_Visual_Compatible_seed42, detector YOLOv8"
+  },
+  {
+    "archivo": "estudio/V3_E5_Visual_Compatible_seed42/patrones.pt",
+    "sha256": "d6e40b10f3bab309670f63e72ac047a780a42281e1cda800df0f29785caf3d97",
+    "bytes": 756599,
+    "licencia": "AGPL-3.0-only",
+    "procedencia": "V3_E5_Visual_Compatible_seed42, clasificador de seis puntos"
+  },
+  {
+    "archivo": "estudio/V3_E6_Aumentos_Controlados_seed42/best.pt",
+    "sha256": "42682988e4a16181289343199f9c478c11219b48d3c0e483b1336016884748c8",
+    "bytes": 6279210,
+    "licencia": "AGPL-3.0-only",
+    "procedencia": "V3_E6_Aumentos_Controlados_seed42, detector YOLOv8"
+  },
+  {
+    "archivo": "estudio/V3_E6_Aumentos_Controlados_seed42/patrones.pt",
+    "sha256": "0addd4b2176e457e06edb9154e86b64c46c5b80b17889c54c30cec0735d14942",
+    "bytes": 756599,
+    "licencia": "AGPL-3.0-only",
+    "procedencia": "V3_E6_Aumentos_Controlados_seed42, clasificador de seis puntos"
+  },
+  {
+    "archivo": "estudio/V3_E6_Aumentos_Controlados_seed123/best.pt",
+    "sha256": "aa3aa6d031b9a47ea48864f3318d35e12b9a468dbb7d4c7ab31ad508a5091575",
+    "bytes": 6276138,
+    "licencia": "AGPL-3.0-only",
+    "procedencia": "V3_E6_Aumentos_Controlados_seed123, detector YOLOv8"
+  },
+  {
+    "archivo": "estudio/V3_E6_Aumentos_Controlados_seed123/patrones.pt",
+    "sha256": "b377dd72beba1656186f9489670bd3502f5ed2bdb6322ee5a4ec6648f3a58e3b",
+    "bytes": 756599,
+    "licencia": "AGPL-3.0-only",
+    "procedencia": "V3_E6_Aumentos_Controlados_seed123, clasificador de seis puntos"
+  },
+  {
+    "archivo": "estudio/V3_E6_Aumentos_Controlados_seed2026/best.pt",
+    "sha256": "4d0335e7a8944cd45578cb93898878edf6782fabd9c050e7f6523ecee1535727",
+    "bytes": 6279722,
+    "licencia": "AGPL-3.0-only",
+    "procedencia": "V3_E6_Aumentos_Controlados_seed2026, detector YOLOv8"
+  },
+  {
+    "archivo": "estudio/V3_E6_Aumentos_Controlados_seed2026/patrones.pt",
+    "sha256": "002524ecef301ff262d8a92d3396d71721c7eea5ddf57bd835ebf9281ab560cc",
+    "bytes": 756599,
+    "licencia": "AGPL-3.0-only",
+    "procedencia": "V3_E6_Aumentos_Controlados_seed2026, clasificador de seis puntos"
+  },
+  {
+    "archivo": "estudio/V3_E6_Aumentos_Controlados_seed42/detector.onnx",
+    "sha256": "3c242e1115d71c6b84757dbd6c2c3e3538b0c85d6135d8f2c319ea0de3c81e36",
+    "bytes": 12312359,
+    "licencia": "AGPL-3.0-only",
+    "procedencia": "V3_E6_Aumentos_Controlados_seed42, exportación ONNX conservada en la corrida integral"
+  },
+  {
+    "archivo": "v5/best.pt",
+    "sha256": "a32809efbe50e2c0641410abdfe151d82648ecead1a85361661b89a2de365c00",
+    "bytes": 6558378,
+    "licencia": "AGPL-3.0-only",
+    "procedencia": "V5, detector utilizado en las comparaciones históricas y exportado para Android"
+  },
+  {
+    "archivo": "v5/braillescan_v5.onnx",
+    "sha256": "7c2868c0b0cfde1056924107ce0022d632bf716788ca9e67e9f69724867c1743",
+    "bytes": 12881369,
+    "licencia": "AGPL-3.0-only",
+    "procedencia": "V5, exportación ONNX incluida en el lector Android"
+  },
+  {
+    "archivo": "android/ocr_modelos_19.zip",
+    "sha256": "a960fa44c23303871786fc9fdbcedfdc45c877a657d308b0d963e87396861a59",
+    "bytes": 19074451,
+    "licencia": "AGPL-3.0-only",
+    "procedencia": "Modelos ONNX y configuración exactos de Android 1.9 y 1.9.1"
+  }
+]
