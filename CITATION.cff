@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Si usas Braille Scan, cita esta versión del software."
+title: "Braille Scan"
+type: software
+version: "1.9.1"
+authors:
+  - family-names: "Calero Falcon"
+    given-names: "Gonzalo Manuel"
+  - family-names: "Huanacuni Gomez"
+    given-names: "Jean Carlos"

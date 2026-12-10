@@ -1,0 +1,4 @@
+Nabra-82M, voz en árabe estándar moderno de Oddadmix. Licencia Apache-2.0.
+https://huggingface.co/oddadmix/Nabra-82M-v0.1
+Versión ONNX int8 para Sherpa-ONNX, marwanelamami y csukuangfj.
+https://huggingface.co/csukuangfj/nabra-82m-arabic-int8

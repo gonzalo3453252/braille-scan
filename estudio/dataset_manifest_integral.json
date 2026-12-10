@@ -1,0 +1,125 @@
+{
+  "huella": "de0fcfe8ffa3a69f5de34c7ff166bfa8456778c7dda0cce9c91d910677131354",
+  "originales": [
+    {
+      "fuente": "ibero",
+      "archivo": "Braille-Iberoamericano Dataset.v8i.yolov8.zip",
+      "existe": true,
+      "rol": "Detección y patrones con mapeo verificable",
+      "bytes": 1418830237,
+      "sha256": "710b55e934d2ea4cccecf389235e4828887038eb3f73d1f326aea03e2191eaf2"
+    },
+    {
+      "fuente": "dsbi",
+      "archivo": "DSBI-master.zip",
+      "existe": true,
+      "rol": "Prueba externa de anverso y reverso anotados",
+      "bytes": 383739376,
+      "sha256": "79f83da049e547e82cd5bf413de66a9c521f3cd573f3502e828dcec63c01e2b4"
+    },
+    {
+      "fuente": "mendeley",
+      "archivo": "Dataset Multi Braille Characters.zip",
+      "existe": true,
+      "rol": "Prueba externa de secuencias cortas fotografiadas",
+      "bytes": 101237268,
+      "sha256": "4c75094fd34035a44dd2c520dfca263f4c3e02fabd7a8f753124423e24fd3efd"
+    },
+    {
+      "fuente": "amharico",
+      "archivo": "Amharic_Train.zip",
+      "existe": true,
+      "rol": "OCR de líneas con un modelo CTC y prueba oficial",
+      "bytes": 86176306,
+      "sha256": "02fa407c525d33acce9305f748b6d1d460bce3e6c30255071bbdb692118cf502"
+    },
+    {
+      "fuente": "amharico",
+      "archivo": "Amharic_Test.zip",
+      "existe": true,
+      "rol": "OCR de líneas con un modelo CTC y prueba oficial",
+      "bytes": 2713444,
+      "sha256": "429dde45ec55f2e7118739702f50706279bf21540cc4ca58c8587dd27c411c8c"
+    },
+    {
+      "fuente": "arabe",
+      "archivo": "Arabic Braille.v5i.yolov8.zip",
+      "existe": true,
+      "rol": "Detección y patrones con tabla de árabe",
+      "bytes": 31553851,
+      "sha256": "0474420c0c7357a86f5b3ba946580af9159e6370a62fc5c66e468739d14e16f5"
+    },
+    {
+      "fuente": "chino_texto",
+      "archivo": "train-00000-of-00001.parquet",
+      "existe": true,
+      "rol": "Entrenamiento y evaluación de decodificación contextual",
+      "bytes": 80474813,
+      "sha256": "902fab78da2ffbeffeccd62872e5703363d31942b4d1b30a991fb7f3a44ff173"
+    },
+    {
+      "fuente": "chino_texto",
+      "archivo": "validation-00000-of-00001.parquet",
+      "existe": true,
+      "rol": "Entrenamiento y evaluación de decodificación contextual",
+      "bytes": 11758450,
+      "sha256": "28941fae359dd15060abdd271a12375e74873bd0b6c7494b39e2657cd8241de0"
+    },
+    {
+      "fuente": "chino_texto",
+      "archivo": "test-00000-of-00001.parquet",
+      "existe": true,
+      "rol": "Entrenamiento y evaluación de decodificación contextual",
+      "bytes": 12409631,
+      "sha256": "61a53a33297be02030425210cde052f364e18eea7dcee29c5ead4bcc113e5118"
+    },
+    {
+      "fuente": "chino_real",
+      "archivo": "braille_segment_character_natural.zip",
+      "existe": true,
+      "rol": "Prueba externa de detección y patrones en escenas",
+      "bytes": 113795716,
+      "sha256": "9e6dd87fd78511e3d9cde2c263a435a7d87ca4b58221f121285c9bffe85a07d7"
+    },
+    {
+      "fuente": "ingles",
+      "archivo": "English_Braille.zip",
+      "existe": true,
+      "rol": "Clasificación visual auxiliar, 26 originales con variantes",
+      "bytes": 1361006,
+      "sha256": "4d2eb71c3842d287c90efc5bad76e07efa551df962fc926e834cd7538fe5f9a0"
+    },
+    {
+      "fuente": "liblouis",
+      "archivo": "liblouis-master.zip",
+      "existe": true,
+      "rol": "Tablas de transcripción braille-texto",
+      "bytes": 18089207,
+      "sha256": "8f3c040a9832147ded17999982334191a8cbabbea0394149b42147688739e499"
+    },
+    {
+      "fuente": "coreano",
+      "archivo": "Korean Braille.zip",
+      "existe": true,
+      "rol": "Prueba lingüística y referencia de audio",
+      "bytes": 14619084,
+      "sha256": "7f525a875a225c6d8bc5c5dd686f9ff6500c8be424ded7084a8be76dbf59f3c9"
+    },
+    {
+      "fuente": "flores",
+      "archivo": "FLORES_PLUS.zip",
+      "existe": true,
+      "rol": "Prueba de traducción entre idiomas",
+      "bytes": 39576336,
+      "sha256": "7cf70f852e680f3bef694af1d8e0b7c9ce858821545cdb17e0ad1ece37f259b1"
+    },
+    {
+      "fuente": "angelina",
+      "archivo": "AngelinaDataset-20261204T182550Z-1-001.zip",
+      "existe": true,
+      "rol": "Control desde cero y modelo combinado",
+      "bytes": 101638493,
+      "sha256": "784119a375a9c5c727be8dbe893b3161027a59ca630e825e4e309c3e3ef11f00"
+    }
+  ]
+}

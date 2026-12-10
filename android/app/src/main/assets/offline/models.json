@@ -1,0 +1,90 @@
+[
+  {
+    "fromLang": "en",
+    "toLang": "ar",
+    "model": "models/en-ar/model.enar.intgemm.alphas.bin",
+    "lexicon": "models/en-ar/lex.50.50.enar.s2t.bin",
+    "vocabs": [
+      "models/en-ar/vocab.enar.spm"
+    ]
+  },
+  {
+    "fromLang": "en",
+    "toLang": "de",
+    "model": "models/en-de/model.ende.intgemm.alphas.bin",
+    "lexicon": "models/en-de/lex.50.50.ende.s2t.bin",
+    "vocabs": [
+      "models/en-de/vocab.ende.spm"
+    ],
+    "profile": "tiny"
+  },
+  {
+    "fromLang": "en",
+    "toLang": "es",
+    "model": "models/en-es/model.enes.intgemm.alphas.bin",
+    "lexicon": "models/en-es/lex.50.50.enes.s2t.bin",
+    "vocabs": [
+      "models/en-es/vocab.enes.spm"
+    ],
+    "profile": "tiny"
+  },
+  {
+    "fromLang": "en",
+    "toLang": "fr",
+    "model": "models/en-fr/model.enfr.intgemm.alphas.bin",
+    "lexicon": "models/en-fr/lex.50.50.enfr.s2t.bin",
+    "vocabs": [
+      "models/en-fr/vocab.enfr.spm"
+    ],
+    "profile": "tiny"
+  },
+  {
+    "fromLang": "en",
+    "toLang": "it",
+    "model": "models/en-it/model.enit.intgemm.alphas.bin",
+    "lexicon": "models/en-it/lex.50.50.enit.s2t.bin",
+    "vocabs": [
+      "models/en-it/vocab.enit.spm"
+    ],
+    "profile": "tiny"
+  },
+  {
+    "fromLang": "en",
+    "toLang": "pt",
+    "model": "models/en-pt/model.enpt.intgemm.alphas.bin",
+    "lexicon": "models/en-pt/lex.50.50.enpt.s2t.bin",
+    "vocabs": [
+      "models/en-pt/vocab.enpt.spm"
+    ],
+    "profile": "tiny"
+  },
+  {
+    "fromLang": "en",
+    "toLang": "zh",
+    "model": "models/en-zh/model.enzh.intgemm.alphas.bin",
+    "lexicon": "models/en-zh/lex.50.50.enzh.s2t.bin",
+    "vocabs": [
+      "models/en-zh/srcvocab.enzh.spm",
+      "models/en-zh/trgvocab.enzh.spm"
+    ]
+  },
+  {
+    "fromLang": "es",
+    "toLang": "en",
+    "model": "models/es-en/model.esen.intgemm.alphas.bin",
+    "lexicon": "models/es-en/lex.50.50.esen.s2t.bin",
+    "vocabs": [
+      "models/es-en/vocab.esen.spm"
+    ],
+    "profile": "tiny"
+  },
+  {
+    "fromLang": "en",
+    "toLang": "ru",
+    "model": "models/en-ru/model.enru.intgemm.alphas.bin",
+    "lexicon": "models/en-ru/lex.50.50.enru.s2t.bin",
+    "vocabs": [
+      "models/en-ru/vocab.enru.spm"
+    ]
+  }
+]

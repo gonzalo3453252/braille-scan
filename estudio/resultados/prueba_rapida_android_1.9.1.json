@@ -1,0 +1,33 @@
+{
+  "plataforma": "Emulador Android x86_64 sin Wi-Fi, sin datos móviles y sin reenvío ADB",
+  "semillas": [
+    42,
+    123,
+    2026
+  ],
+  "casos": [
+    {
+      "grupo": "real",
+      "sha256": "8c3c67011e47f3ecbf12a1f1eab0fc3b7069d9a1dfec65c229ac2235acf037c9",
+      "modos": [
+        "general",
+        "doble-cara"
+      ],
+      "segundos_1.9": 103.496,
+      "segundos_1.9.1": 77.167,
+      "reduccion_pct": 25.44,
+      "lecturas_identicas": true
+    },
+    {
+      "grupo": "sintetica",
+      "sha256": "6572218b6bcd77657b79e146ab6e1f199caa25a95eb6343975d399d80117fb32",
+      "modos": [
+        "general"
+      ],
+      "segundos_1.9": 42.18,
+      "segundos_1.9.1": 32.441,
+      "reduccion_pct": 23.09,
+      "lecturas_identicas": true
+    }
+  ]
+}

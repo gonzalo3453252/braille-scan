@@ -1,0 +1,36 @@
+Traducción local: Bergamot @browsermt/bergamot-translator 0.4.9, MPL-2.0.
+Código: https://github.com/browsermt/bergamot-translator/tree/8cc5d0495479c9ec56eafafd6bcd7fb5b929ca98
+
+Modelos de traducción: proyecto Mozilla Translations, MPL-2.0.
+Código y registro: https://github.com/mozilla/translations
+Archivos: https://huggingface.co/assafvayner/translatte-pair-models/tree/6b248f2c3d44fdb7f9febcc9ca8e1adbd3cb781f
+
+Español, inglés, portugués, francés, italiano y alemán: voces Piper VITS int8
+(ALD, LJSpeech, Faber, Siwis, Paola y Thorsten). Ver sus fichas de procedencia.
+https://huggingface.co/rhasspy/piper-voices
+https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models
+
+Mandarín: AISHELL-3 VITS, Icefall y Sherpa-ONNX. Corpus Apache-2.0.
+https://www.openslr.org/93/
+https://k2-fsa.github.io/sherpa/onnx/tts/pretrained_models/vits.html
+
+Árabe estándar moderno: Nabra-82M int8, Apache-2.0.
+https://huggingface.co/oddadmix/Nabra-82M-v0.1
+https://huggingface.co/marwanelamami/nabra-82m-sherpa-onnx
+
+Motor de inferencia: Sherpa-ONNX 1.12.40, Apache-2.0.
+Código y paquetes: https://github.com/k2-fsa/sherpa-onnx/releases/tag/v1.12.40
+Conversión de texto a fonemas: eSpeak NG, GPL-3.0-or-later.
+Código: https://github.com/espeak-ng/espeak-ng
+El audio se sintetiza a partir de los pesos de voz neuronales.
+
+La aplicación incluye los 6 modelos Mozilla/Bergamot Tiny en→de/es/fr/it/pt y es→en,
+con las mismas licencias MPL-2.0. Para árabe y chino se incluyen los modelos
+del registro Mozilla indicados arriba. Referencia de los pesos Tiny:
+https://github.com/mozilla/firefox-translations-models/tree/e7957fc407441a5e3e35bbcbf9d60d9b35764618/models/tiny
+
+Inglés a ruso: Mozilla Translations 2.1, MPL-2.0.
+https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/translations-models/records?fromLang=en&toLang=ru
+
+Voz rusa Denis: Piper VITS y Sherpa-ONNX. Grabaciones CC0.
+https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU/denis/medium

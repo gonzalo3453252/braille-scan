@@ -1,0 +1,772 @@
+[
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/16208199091213172220599072788385.labeled.jpg",
+    "sha256": "8c3c67011e47f3ecbf12a1f1eab0fc3b7069d9a1dfec65c229ac2235acf037c9",
+    "celdas": 366
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/image_893.labeled.jpg",
+    "sha256": "d8da0099fb5e22b0aa9fe30cb5d0e314ada427c233faeec981e7cf132e52cb8a",
+    "celdas": 57
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/16149297430347959904043812835237.labeled.jpg",
+    "sha256": "8ed1498498ccd252f867770f2891ddbe1e946f93fdf1d965a86781bcae3bee2d",
+    "celdas": 176
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/16133680849224939776977609910946.labeled.jpg",
+    "sha256": "67ff0355d7b8953da1745daa6f97db55380536dd6545399d64dd63d79b530168",
+    "celdas": 150
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/image_1104.labeled.jpg",
+    "sha256": "3cc192598f5f8f7713a63962529a7cd574a7a3e588cc85101ae37ac3a60b47a7",
+    "celdas": 364
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/16158293792985296089064141415508.labeled.jpg",
+    "sha256": "0335976bd5db2734ada762a86291706b9c715ff5be60aa2df93049834c16c53c",
+    "celdas": 247
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/16212558309825739935733992080657.labeled.jpg",
+    "sha256": "58217a96434a51a8fb311ed31538629d2f2fdfcad7fab2dadeb06dd4d80f627f",
+    "celdas": 403
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/image_757.labeled.jpg",
+    "sha256": "8393a2bb445824c3b523b3515cc1c2ef050981a2a0b583c2022766a2c5b423d1",
+    "celdas": 227
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/16176160088617889824558606265568.labeled.jpg",
+    "sha256": "ef53f2800dddf6078116101d1c34331389edbf092aff019ec920001c1e8b8d40",
+    "celdas": 255
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/16175620075383318290172083202563.labeled.jpg",
+    "sha256": "9744ed8772e5bf75d265b6c5cbb92927d28b4cd6f91a3a744a483b3bb9ac7b49",
+    "celdas": 180
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/WhatsApp_Image_2021-02-03_at_15.28.58.labeled.jpg",
+    "sha256": "8ae8cc2fd46265febaefe6d9556945487020db3657f035dfbd4e30668b3e7ed5",
+    "celdas": 171
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/16214103262132543716715191555641.labeled.jpg",
+    "sha256": "054eb5cf9c1eaa8be7df0bcea1a8f1ae808d89a2c61f123d3d76fd4f2e11fcea",
+    "celdas": 355
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/16196980837743756197191329946704.labeled.jpg",
+    "sha256": "fe87ff169a3d1a9bbe06e0e80a2e1eca3edc48a224460ed3444e69e93cb8e699",
+    "celdas": 340
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/16123469868604291475964485342376.labeled.jpg",
+    "sha256": "cf901ff91669bdfc12f81629490d5a873003360f3f058b53fa2948291a0fdfaf",
+    "celdas": 201
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/16208094668749062583560245145727.labeled.jpg",
+    "sha256": "3454f043c6237b536f2d85e3b73746401565ccee31be7ef1a0beca589c19b8c4",
+    "celdas": 88
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/image_768.labeled.jpg",
+    "sha256": "aa835e0ce0b210476dad38c4f473426c92177c87095baeb2896c7e49feecc453",
+    "celdas": 325
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/3_8.labeled.jpg",
+    "sha256": "e1ab42b0539bf2026981e0b6ad80fc5a49ddb073e8123f1bc945b7ad3ebf209a",
+    "celdas": 299
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/16163497582185916133037327975287.labeled.jpg",
+    "sha256": "5273a746c22e7a3115675d93a0fe4b73ba05bd88fecabc413a52ca2efbedb289",
+    "celdas": 286
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/pic1615798032090.labeled.jpg",
+    "sha256": "77f996db4b32a3accecfd113ebbb97b1ca258d595b8610792cf29d630bde6463",
+    "celdas": 473
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/16207179832707389675765890422772.labeled.jpg",
+    "sha256": "5e16e33f8f64e2b3882d96ded5734c532e5cb4593027111495d2d52192f904e7",
+    "celdas": 388
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/image_1330.labeled.jpg",
+    "sha256": "7bc0a604b3abc9c121683b74a609e99791f925da73046d3586f7fd0e6de465b3",
+    "celdas": 570
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/image_1821.labeled.jpg",
+    "sha256": "33101b44f1bbbc460b7d1d0ca6d6113f255a5ac17d2b8d1fdeed02e3856fe455",
+    "celdas": 326
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/image_264.labeled.jpg",
+    "sha256": "fe00d13f9222066dc4b43d0c6dd5035aa56110983681d5502f9ca1b3e4cfe6a6",
+    "celdas": 165
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/16166167545185647725257998309614.labeled.jpg",
+    "sha256": "b056c3c88063dcdaa9625f783bab559f60e059d4017912371563792f9914778c",
+    "celdas": 511
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/pic1617087696042.labeled.jpg",
+    "sha256": "7da03c03f23022912f9a3408634b6b81a5e5aaad65e45765e08eec88e38ebc3a",
+    "celdas": 212
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/16187743941276670750846468527301.labeled.jpg",
+    "sha256": "d8742fbb5ac57cd9fa67dba024c50a8e188bae55229f36fd0cfc23de788d6d13",
+    "celdas": 306
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/1613636025206..labeled.jpg",
+    "sha256": "cc93bc6bfef79cd4898b59f57a77bab931f9b8be251aa6a3684a64c68f53b011",
+    "celdas": 254
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/1614564047878-1850303651.labeled.jpg",
+    "sha256": "03811567341576a5e679cff9fcf9c2666f31b39ee4627b5bc062aa415757d074",
+    "celdas": 283
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/0c62b07dc3ff44e4982cbb573f3b6d95.labeled.jpg",
+    "sha256": "266c065553d14d0fe342c502a59c415a8dbc54bc1c256f6b5a5d43166d4d1c7c",
+    "celdas": 92
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/0fefa93494664df3b677a9b36ac4660f.labeled.jpg",
+    "sha256": "850692c82952e3d80951481d54102d014446f0af4cd51958982498c19d66c71f",
+    "celdas": 130
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/1557DB84-0324-4C67-8F98-EF9C5862F669.labeled.jpg",
+    "sha256": "2b019436c6b0f659384fbe4d9607df59a911077e08ca14abb8cf19e55650b961",
+    "celdas": 49
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/16117401078905499179755929287133.labeled.jpg",
+    "sha256": "baa699e411f229fbdfda07b41a7eb18f40f9b9253e61964e92151607ba15ee85",
+    "celdas": 333
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/16119077073007616661040361423621.labeled.jpg",
+    "sha256": "d893b1675c110ed447dbddffb327c30b18446a5fb2fb8a2c0795c4962c3b30f5",
+    "celdas": 221
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/20936b0a999745edb5853b017d9602a7.labeled.jpg",
+    "sha256": "e899c373e2c06dd2e278a9df5778184657fca418420788c04c7274bde03aa79b",
+    "celdas": 494
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/3397e0e8762f4e02a10de0647f0799c5.labeled.jpg",
+    "sha256": "6cc7bf0611bd68a4262cbbf094abe4df87a97d2f2558a97f4c96924e5cffe581",
+    "celdas": 221
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/34adf8a76fb848688b020a1622f959fe.labeled.jpg",
+    "sha256": "042affbe1906d2bb83e32f18c1e794d09d3393053294aabc9cf3ef3c62d566a3",
+    "celdas": 89
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/3b23872d176e473d845af27fe791c886.labeled.jpg",
+    "sha256": "fc357ccc52ae9de7b094fa6762a9232d999dc32ba4fb9067ad1c77a2708d07ba",
+    "celdas": 252
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/3cbd0fff5fa64efda15a1fee5eee4a8f.labeled.jpg",
+    "sha256": "f98861edc74c9847cd9f819a5621e2d4b905bbd6d1fb7ea064fa5254021bc04f",
+    "celdas": 135
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/433ce4ded21b44f780920e3b2f463543.labeled.jpg",
+    "sha256": "0f625448941791a441bc05ef0238372df21b7f8c9e136a76f27ef703e0d93c33",
+    "celdas": 261
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/4661bc1cddc64d9386f912234a3bbec9.labeled.jpg",
+    "sha256": "105be95e5c2c55f4aa525a590c9b17724c2b88d9ce27e5db41aed133b3f0aa14",
+    "celdas": 165
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/51540f5a38b84ed4b92367897569c565.labeled.jpg",
+    "sha256": "77493c92be6265300fbd740e8050b639a8584fa3c46f30da1d9e23ce7eb13474",
+    "celdas": 252
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/592644964b764e4090a3c8b35ea042c7.labeled.jpg",
+    "sha256": "9ca8bebde639009bd8eab7aeb8a9f71150807294717aeeef43e7e28968585f53",
+    "celdas": 163
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/828bc57f3ebe45feaa6fde7e51bab570.labeled.jpg",
+    "sha256": "e57544d8766381f99fd56b7c4978e5ed860cd64694cf1c06fc4e5b373ea90133",
+    "celdas": 166
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/af3d648e88464c7bad4bc334bb2c16a4.labeled.jpg",
+    "sha256": "40a15bc7218d91a0959fed4781e60718fa47b3d435c08c528a5f7198273fe2b3",
+    "celdas": 203
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/b5a96649882440b7b7c189349da0dd12.labeled.jpg",
+    "sha256": "2b6aa455b373c7517ad251356c4d8342f174683959ae8e6423ddc940b851304a",
+    "celdas": 332
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/e60588dd418f473e8c6ba0ce9bfcbab0.labeled.jpg",
+    "sha256": "70dbb55f8d88d3a9b78e2e288dbeecebf1ae4cd3c7e28556876ba9fa0d6b614a",
+    "celdas": 223
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/eda9f16c8aca4aa3ad6ca74116dbbe72.labeled.jpg",
+    "sha256": "f234eae4013e6190a584c1ce649386d08d9e1e09368c4e4bec017c6804437456",
+    "celdas": 455
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/f271f266efc0417b90ec62a86874121e.labeled.jpg",
+    "sha256": "5e886ae0327538b5858c633067b8c545367b19bc5ce91d7b8c6215f3f72dbda9",
+    "celdas": 228
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/f4f053aebc60433882a6d534e9cd8afe.labeled.jpg",
+    "sha256": "a1f78ff419aa2309b3871a95bc80f7023b0650ca58ece7d6e2aec98638ac2da7",
+    "celdas": 363
+  },
+  {
+    "conjunto": "angelina",
+    "particion": "prueba",
+    "archivo": "uploaded/test2/f77b3332e0034c29807a841515b98142.labeled.jpg",
+    "sha256": "cef6684543f43ff8d3eaea541167099f4eb31532946bc0c5325b36d54fc316e6",
+    "celdas": 208
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0001.jpg",
+    "sha256": "6572218b6bcd77657b79e146ab6e1f199caa25a95eb6343975d399d80117fb32",
+    "celdas": 261
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0002.jpg",
+    "sha256": "a67ff886929bb046bf31e772864945d4ea8ed7e99cb85f4cedcd2605ef6a9601",
+    "celdas": 244
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0003.jpg",
+    "sha256": "fd65f5a3f9bf3678fc5e5569d8145b89c8c4073c3b9b121c5e499570514d0e67",
+    "celdas": 250
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0004.jpg",
+    "sha256": "220308bd6265c53030740d478a05935d065576980bc8f2ab074b2005b8c87b3c",
+    "celdas": 235
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0005.jpg",
+    "sha256": "7c568e7116e8079ae9be74e4a628298507ea8f114341bf413d12aa1a2c496e4e",
+    "celdas": 261
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0006.jpg",
+    "sha256": "7c361d84b7b7943a83a35dbc372241693ea3d48fd970f0dfb1855bb150fdbf3c",
+    "celdas": 248
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0007.jpg",
+    "sha256": "9f84d01c77e29c61b13f4df26d50cc08e75c6dcbb1a1f1703a3c39fd6620745b",
+    "celdas": 44
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0008.jpg",
+    "sha256": "50b7e2f7de95d582cdb7216cac36420886dd2595e7c25119c5fe750887ecd052",
+    "celdas": 248
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0009.jpg",
+    "sha256": "feb2eb84c5cba094f8aa70c46a286bec97fe192e9cc5bc2f8450b035a79ddfe2",
+    "celdas": 259
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0010.jpg",
+    "sha256": "68d0f8785c6e64ed5cd3b4f568313f41c099b51ea598329b7b45952c6f3df675",
+    "celdas": 264
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0011.jpg",
+    "sha256": "5ab00ff160e329c400e14e8bed321b9356296e85b6323793090c42c9ff906bf3",
+    "celdas": 245
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0012.jpg",
+    "sha256": "8d9954789b43f452a70d72453840e85a9587877900500a41921d1189e00b09d0",
+    "celdas": 250
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0013.jpg",
+    "sha256": "6f774d50646581f82b51838d5fbe0e5a4a30801db3ed88d82cc6892bf3a51c51",
+    "celdas": 239
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0014.jpg",
+    "sha256": "d69bef5a78aff651937f515e6d2c1b7133b243cceeecad300c26574187be1c9f",
+    "celdas": 251
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0015.jpg",
+    "sha256": "f9d75acda633a4df7e4e38c6a2273d640df3552ef75b50937046b7dfec0b3c68",
+    "celdas": 56
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0016.jpg",
+    "sha256": "9dbd617d545baf35ef89ced6b4b0fb680deedfc3de4948b0b5987b22f65e3239",
+    "celdas": 231
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0017.jpg",
+    "sha256": "0b8dc4d0f143d7a2c9778a989a0fa959ae5b0e7f92e5b5c682477330b89718ce",
+    "celdas": 246
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0018.jpg",
+    "sha256": "e193273f32e61e7a5a5ca5929e5ffa10b2fd4eacacb9dea13f58fe214f34d5e5",
+    "celdas": 265
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0019.jpg",
+    "sha256": "8d38d6c5800f8def2752dff78c6d5864f9fbb66e2cbae55452ed598304bb17b3",
+    "celdas": 250
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0020.jpg",
+    "sha256": "48e82c2969a72398d60132bffeca875f36cd45ed31b5c02a27c3b7e8a231ca5e",
+    "celdas": 262
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0021.jpg",
+    "sha256": "a1e0ee6368c41a9e68f51fc0d4efd36fc181a22625ce657c81b4ad8a3ea2948b",
+    "celdas": 243
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0022.jpg",
+    "sha256": "580a846b446eed24354c360b748e8c13bd6f007d0718c275ec69bbc2d29b816e",
+    "celdas": 234
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0023.jpg",
+    "sha256": "e68fe0a519c957a249f647b8629f9eedac49817f58893283c6209293f236ceb6",
+    "celdas": 67
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0024.jpg",
+    "sha256": "5845fea77ec27a202e359427aab2a1e8e0824e40d65fd3faa8dc69ae81acafd0",
+    "celdas": 257
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0025.jpg",
+    "sha256": "d1d8bfe50ea17fef0881cab5abe4d74cd05f98c02ce307b08b1537afe93a8b70",
+    "celdas": 232
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0026.jpg",
+    "sha256": "6120c8ef59aedb360d08daecce31825142352cddc4e12fc5abe099d3a6fbc575",
+    "celdas": 256
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0027.jpg",
+    "sha256": "45ba02d29bf4d930e42cb54f313af91d3e20c55c30f6f6554a0fa377b5ed9a02",
+    "celdas": 227
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0028.jpg",
+    "sha256": "1b40bb4299ef841099fa28e3739e2e4792a200ab4338245dd496dcec80904b24",
+    "celdas": 247
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0029.jpg",
+    "sha256": "39233bcc8e5d6f3579def704cab70b29a9d0182bbec50aea2c11919897fba99f",
+    "celdas": 234
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0030.jpg",
+    "sha256": "2ca9c0bf15579604e667cf629e4933b293a827b0b4b96d9b2a6b3fbaafadee0a",
+    "celdas": 261
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0031.jpg",
+    "sha256": "668541cd128a5da3f9e4bde655007f3abf09d30f5a7bfc96d302231aeacfa32f",
+    "celdas": 39
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0032.jpg",
+    "sha256": "b71d42f14654d1503dee369ff0ed4bbdfe99806850914a6a012c5d4beaaaa905",
+    "celdas": 257
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0033.jpg",
+    "sha256": "caee4d1a31af45e6b24e474fb5a94858f2dd4931738d2c83b6d6b7b744c18323",
+    "celdas": 242
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0034.jpg",
+    "sha256": "665cb6e3e54ca3d9ceba46dbbbffdeed3783a75bec4bab958f32efc78b37742e",
+    "celdas": 241
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0035.jpg",
+    "sha256": "ef525a70e84f762c47966530f9fa6022f1310aba918a3e4bd5d29aa65ec5c0a2",
+    "celdas": 239
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0036.jpg",
+    "sha256": "40478333ee050979288f2a8d74286a22cb46db16ff77ed2b75c81d9de81b14db",
+    "celdas": 245
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0037.jpg",
+    "sha256": "9f13c2580d3aeb22c678daf761a6fc3792f7c910ff4eba7f9ef4261e55dc19aa",
+    "celdas": 237
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0038.jpg",
+    "sha256": "cfea2b03e26174d8dac27fc6d0985c3d07e3c6e5c263b433e5a632bcef355d8c",
+    "celdas": 255
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0039.jpg",
+    "sha256": "f71832015754a3afe81d55743fc884ab0fa73bc3c98cc1aa45845e32d6b849c7",
+    "celdas": 30
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0040.jpg",
+    "sha256": "1c81b84949131044dd47f8e26383d114d50a0811cbcb8f0f1dc92fb7a51dc30b",
+    "celdas": 235
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0041.jpg",
+    "sha256": "177dd3e6b1cd5f70d03c7c6ed96d8ffe35f2e47406b284f5aab09dc8cae936b9",
+    "celdas": 223
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0042.jpg",
+    "sha256": "e837630ee7e4388dc0e64318e694b41e7671324326978ba0560228ea843a9797",
+    "celdas": 238
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0043.jpg",
+    "sha256": "4f567874a4ef3c8045a47547a8a039f4137b0acf86b798ddf55b45c03c2c045e",
+    "celdas": 258
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0044.jpg",
+    "sha256": "17181ccc159a14a431d8ff8a33e28cc0dec05a0540111d933d05e9db71e3abbd",
+    "celdas": 240
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0045.jpg",
+    "sha256": "c1f1e65cb5eee6af870975f71e0d3d911d6e6f051a2348292c46b2362f50f569",
+    "celdas": 245
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0046.jpg",
+    "sha256": "5932e408c3d9817468ced2580005ed9847a5fd86fc88808e4ef28a987b58b441",
+    "celdas": 256
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0047.jpg",
+    "sha256": "b3ebb1df1a736da13a643035fc540a2bba1d8ab90610bdd6fab698626a3b6040",
+    "celdas": 58
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0048.jpg",
+    "sha256": "eacd63fff1d1963f6a3a50ccd24fa75884ed495a87e7f6a1239683e988ee3662",
+    "celdas": 244
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0049.jpg",
+    "sha256": "9a57779b285efa83540f4b8126c74ab3533a8ce09b60407cf30c8278fce8cb89",
+    "celdas": 0
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0050.jpg",
+    "sha256": "f50f96062e29335d29ce0392e21df9c688c263c5184a995452ed02280589530f",
+    "celdas": 0
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0051.jpg",
+    "sha256": "c76fc015a7884ad081f29cac8d977866a1aa207c764cacd4c6f2fa57c37a9aea",
+    "celdas": 0
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0052.jpg",
+    "sha256": "a3f43f029504944601cccfdf5daeee6e46de168e1f801624f5313b095c002e44",
+    "celdas": 0
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0053.jpg",
+    "sha256": "1ec04133d15843ab1c75071d6804929b9ab0c362a2ca0ac6a518ccd5a204d5ae",
+    "celdas": 0
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0054.jpg",
+    "sha256": "22d24a4e71ed9c740026f99c3a5a2a36562df8b7ebbaabcf8f96d18ff7b9f8ad",
+    "celdas": 0
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0055.jpg",
+    "sha256": "8904b8d62a7fb9573df54e368f646851f67e1fd6ea2feea30001893d00943a28",
+    "celdas": 0
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0056.jpg",
+    "sha256": "dc3a81a0233bf668c346ba9566c622f7118d911e8f3bb50cd1b44b5efa6ee8b5",
+    "celdas": 0
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0057.jpg",
+    "sha256": "e12a5e0423fcf12cccd911ea5fc702558905b1feed599f8452d2918374bab1cb",
+    "celdas": 0
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0058.jpg",
+    "sha256": "664344e6ca96e0af372246376548eec2fb21e16649af694e03a71f2fd7318b71",
+    "celdas": 0
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0059.jpg",
+    "sha256": "78b290057d807a313784711541065d0a1a9f4d100558a3683abf145e01e53840",
+    "celdas": 0
+  },
+  {
+    "conjunto": "sintetica",
+    "particion": "prueba",
+    "archivo": "datos/prueba/imagenes/S-TEST-0060.jpg",
+    "sha256": "802a648f413519b3da17a6dec2c7591e4613571b399255e5bb6b6d18c8ee00a6",
+    "celdas": 0
+  }
+]

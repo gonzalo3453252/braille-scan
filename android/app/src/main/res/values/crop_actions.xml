@@ -1,0 +1,10 @@
+<resources>
+    <item type="id" name="crop_left"/>
+    <item type="id" name="crop_top"/>
+    <item type="id" name="crop_right"/>
+    <item type="id" name="crop_bottom"/>
+    <item type="id" name="expand_left"/>
+    <item type="id" name="expand_top"/>
+    <item type="id" name="expand_right"/>
+    <item type="id" name="expand_bottom"/>
+</resources>

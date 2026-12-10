@@ -1,2 +1,26 @@
-# braille-scan
-Reconocimiento óptico de braille en Android. Código, cuadernos y resultados del estudio Braille Scan.
+# Braille Scan 1.9.1
+
+Braille Scan reconoce celdas braille de seis puntos en fotos de documentos. La app Android ejecuta el OCR, la traducción y las voces localmente. Los modos disponibles son General y Doble cara.
+
+## Componentes
+
+- `android/` contiene la aplicación Kotlin, el OCR integrado en Python y la instrumentación. Requiere un JDK 17, SDK Android 35 y Python 3.10 para Chaquopy. La APK admite Android 9 o posterior en ARM64 y x86-64.
+- `estudio/cuadernos/` contiene los cuadernos V0–V10 de entrenamiento y auditoría sin sus salidas. Conservan la estructura de carpetas del trabajo. Ajusta la carpeta de datos en el bloque de configuración de cada cuaderno.
+- `estudio/generador/` contiene el código que simula capturas en español. Usa Python, NumPy, Pillow, SciPy y una instalación de Liblouis. Los generadores reciben la ruta a la transcripción Liblouis con `--louis`; `--help` muestra las entradas de cada experimento.
+- `estudio/manifiesto_110_imagenes.json` identifica el conjunto exacto de Android 1.9 por ruta y SHA-256. Obtén las fotos de Angelina del [repositorio original](https://github.com/IlyaOvodov/AngelinaDataset). Los hashes permiten comprobar las dos colecciones. Las 104 imágenes sintéticas y sus anotaciones están en [Zenodo, DOI 10.5281/zenodo.25067034](https://doi.org/10.5281/zenodo.25067034), con licencia CC BY 4.0.
+- `estudio/dataset_manifest_integral.json` identifica las fuentes de la corrida integral. `estudio/particiones_calibracion.csv` registra las páginas de calibración y prueba de V9. `estudio/licencias/Registro.md` enlaza las licencias y las fuentes originales.
+
+## Compilación Android desde los recursos del proyecto
+
+1. `python android/restaurar_recursos.py RUTA_A_COPIA_COMPLETA_ANDROID` verifica pesos OCR, modelos de traducción, voces, WASM y biblioteca Sherpa. El archivo `android/recursos_locales.json` registra todos los binarios requeridos. Sus fuentes y licencias están en `android/app/src/main/assets/offline/licenses/`.
+2. Desde `android/`, ejecuta `./gradlew assembleRelease` o `gradlew.bat assembleRelease` en Windows. Configura `ANDROID_HOME` y, si hace falta, `BRAILLE_BUILD_PYTHON` con la ruta a Python 3.10. La compilación local usa la clave de depuración de tu SDK. Actualizar una instalación requiere la misma firma que la app instalada.
+
+## Evidencia del estudio
+
+Ejecuta `python estudio/resumir_cer.py` para regenerar la tabla del ensayo Android 1.9. El CER micro suma las ediciones y las divide por el total de celdas; el CER macro promedia el CER por imagen positiva. Las imágenes vacías también se cuentan para medir falsas lecturas. El CSV de auditoría de Iberoamericano registra la sensibilidad al retirar los recortes de foto_47.
+
+El ensayo completo corresponde a la APK 1.9, con 50 fotos de Angelina y 60 imágenes sintéticas. La revisión 1.9.1 usa los mismos pesos y su prueba de regresión tiene dos imágenes.
+
+## Licencias y versión pública
+
+Los avisos de proveedores se conservan junto al código que los usa. La licencia del software propio y el permiso de distribución de los pesos están pendientes de confirmación de los autores. La compilación autónoma requiere los recursos del manifiesto.
