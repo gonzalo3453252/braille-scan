@@ -1,0 +1,12 @@
+{
+  "fecha": "2026-12-17 11:24:48",
+  "huellas": {
+    "scanner19.py": "eb21fa33e0031208f8913e4314a7b6de5f602eea02fb70861cf4a0d401955f53",
+    "ib.py": "e11a61c73b6266b4805463cf86a9e154bf6b58ecea3b63227d73832ad2b8892b",
+    "det.py": "a707932b6bd51da09771b4058a84d6dbcb048a55fe967fe4cb1d75db9163380c",
+    "dot_42.npz": "6c929f5e54cb4eb475417c74518cfab29d1cac5ece63e2cb8621cb82b8de6e3b",
+    "dot_123.npz": "37f96d87398f2c3f4086d315be15dc54e05559a024babb2a36521086c3eae617",
+    "dot_2026.npz": "7785a2d01d70fdd2fb97dd91f848a749b16ee497063040dc6a1ceaa83ccf5610",
+    "calib.json": "236691b656aae8cefaa8f5c709b3577d74c71de6c7ff99b4ecffc9aa88ae0842"
+  }
+}

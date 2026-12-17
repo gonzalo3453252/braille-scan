@@ -1,0 +1,2 @@
+# Preserve byte hashes of the locked experiment on all systems.
+* -text whitespace=cr-at-eol

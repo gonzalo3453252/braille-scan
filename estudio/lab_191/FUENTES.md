@@ -1,0 +1,19 @@
+# Datos, usos y exclusiones de la revisión 1.9.1-repro.5
+
+Última comprobación documental del 17 de diciembre de 2026. Esta revisión aporta programas propios y medidas de error. No contiene fotografías, anotaciones de puntos, transcripciones, archivos de inferencia sin procesar, claves, APK ni pesos de las redes de puntos de Lab. La licencia del software no atribuye licencias a los datos de origen.
+
+## DSBI
+
+Renqiang Li y colaboradores publicaron [el artículo de DSBI](https://doi.org/10.1145/3301506.3301532) y [el conjunto original](https://github.com/yeluo1994/DSBI/tree/6937eb8973efe5ff337e5c018485cb626303f5c2). El [artículo abierto, secciones 2 y 4.4](https://arxiv.org/abs/1811.10893) explica el diseño de una evaluación con escaneos a doble cara. La [sección Citation](https://github.com/yeluo1994/DSBI/blob/6937eb8973efe5ff337e5c018485cb626303f5c2/README.md#L87-L94) solicita atribución. No se identificó una licencia expresa de las imágenes o de sus anotaciones en esa revisión. La cita documenta la procedencia. No se presenta como autorización para distribuir los materiales.
+
+* **Estudio histórico y Android 1.9.1 estable.** Las 133 caras se emplearon para evaluar el lector. Ninguno de los pesos ya publicados en las revisiones 1 a 4 se entrenó con DSBI.
+* **Extensión 1.9.1 Lab.** Después de la primera consulta se desarrollaron detectores de puntos con 35 caras de la lista oficial de entrenamiento, de las cuales 29 intervinieron en el ajuste de las redes y seis en la revisión interna. Las 98 caras de la lista oficial de prueba quedaron fuera de ese ajuste. Los parámetros de la variante óptica sin pesos persistentes también se estudiaron sobre las 35 caras de desarrollo. La aplicación experimental y sus pesos permanecen locales.
+* **Consultas.** La [primera consulta del 12 de diciembre, hora de Lima](https://github.com/yeluo1994/DSBI/issues/3) se refería a la evaluación externa. El [17 de diciembre ampliamos la solicitud](https://github.com/yeluo1994/DSBI/issues/3#issuecomment-7823723989) para indicar el uso posterior en entrenamiento y preguntar por separado por la publicación de resultados, código, estadísticas por entrada, pesos y aplicación. Al cierre de la comprobación no constaba respuesta pública de los responsables. Una petición abierta no equivale a una licencia.
+* **Reproducción.** El verificador estadístico funciona con recuentos numéricos. Para repetir la lectura de imágenes se requieren las fuentes originales por separado y un fundamento válido para el uso previsto. La versión geométrica calcula un discriminante temporal por imagen y no carga parámetros de la red de Lab. Su CER se informa por separado.
+
+## Otros conjuntos
+
+* [Angelina v1.1](https://github.com/IlyaOvodov/AngelinaDataset), Ilya G. Ovodov, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se agruparon documentos, procesaron imágenes y compararon secuencias por fotografía. [Respuesta del autor](https://github.com/IlyaOvodov/AngelinaDataset/issues/3#issuecomment-7738376364).
+* [Braille-Iberoamericano Dataset v8](https://universe.roboflow.com/edwin-hurtado/braille-iberoamericano-dataset/dataset/8), Edwin Hurtado. ODbL 1.0 para la base de datos, con la distinción de derechos sobre sus contenidos de la [sección 2.4](https://opendatacommons.org/licenses/odbl/1-0/#relationship-to-contents-in-the-database). Se compararon patrones de puntos y se calcularon métricas de clasificación. No se modificaron las etiquetas. La procedencia de seis pares de similitud de foto_47 sigue sin confirmarse.
+* [104 imágenes sintéticas en español](https://doi.org/10.5281/zenodo.25067034), Calero Falcon y Huanacuni Gomez, CC BY 4.0. Se empleó el subconjunto de 60 de la prueba de Android y se calcularon métricas y controles de lectura.
+* El [registro de licencias](../licencias/Registro.md) y el [informe de fuentes](../trazabilidad_12dic/Fuentes_y_permisos.md) conservan el detalle de las revisiones anteriores.

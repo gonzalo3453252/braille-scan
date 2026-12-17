@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="pe.unmsm.braillescan.externa191">
+  <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="34"/>
+  <application android:allowBackup="false" android:label="Evaluación externa"/>
+  <instrumentation android:name="pe.unmsm.braillescan.externa191.Test19" android:targetPackage="pe.unmsm.braillescan.finalapp.usb" />
+</manifest>
