@@ -1,0 +1,15 @@
+param([Parameter(Mandatory)][string]$Serial,[int]$Port=5037,[string]$Log="run",[int]$Jobs=2,[int]$Start=0,[int]$End=50,[string]$Arms="all,42,123,2026",[switch]$Install)
+$ErrorActionPreference='Stop'
+$w=$PSScriptRoot
+if ($Serial -notmatch '^emulator-[0-9]+$') {throw 'Seleccione un emulador local'}
+$adb="$env:ANDROID_HOME/platform-tools/adb.exe"
+$dev=@('-P',"$Port",'-s',$Serial)
+if (($Log -notmatch '^[a-z0-9_-]+$') -or (Test-Path -LiteralPath "$w/$Log.log")){throw "Elija otro nombre de registro"}
+$net=& $adb @dev shell 'settings get global airplane_mode_on; settings get global wifi_on;settings get global mobile_data'
+if (($net -join '') -ne '100' -or (& $adb @dev reverse --list) -match '\S') { throw "Comprobar aislamiento local: $net" }
+if($Install){& $adb @dev install -r -t "$w/ablation.apk";if ($LASTEXITCODE) {throw 'Falló la instalación'}}
+& $adb @dev shell am instrument -w -r -e jobs $Jobs -e from $Start -e until $End -e arms $Arms pe.unmsm.braillescan.ablacion19/.Test19 | ForEach-Object {
+ [IO.File]::AppendAllText("$w/$Log.log", "$_`n", [Text.UTF8Encoding]::new($false))
+ if($_ -like '*row=*'){ Get-Date -Format 'HH:mm:ss' } else {Write-Output $_}
+}
+if((Get-Content -LiteralPath "$w/$Log.log" -Tail 1) -ne 'INSTRUMENTATION_CODE: -1') {throw "No se completó la instrumentación"}

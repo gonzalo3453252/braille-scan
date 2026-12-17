@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="pe.unmsm.braillescan.ablacion19">
+  <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="34"/>
+  <application android:allowBackup="false" android:label="Ablación local"/>
+  <instrumentation android:name="pe.unmsm.braillescan.ablacion19.Test19" android:targetPackage="pe.unmsm.braillescan.finalapp.usb" />
+</manifest>

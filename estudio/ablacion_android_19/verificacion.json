@@ -1,0 +1,61 @@
+{
+  "apk": [
+    {
+      "version": "1.9",
+      "sha256_apk": "96108726289be7cfa8f771c68e0f86adaa8ed5e0b7e241ed514418453bef059d",
+      "sha256_ocr_modelos_19_zip": "a960fa44c23303871786fc9fdbcedfdc45c877a657d308b0d963e87396861a59",
+      "sha256_app_imy": "847aa20ee16c724380d0f20bd5c844801a7622f2cd3c2a5e0f1a5d013a595728",
+      "archivos": 45,
+      "onnx": 28,
+      "onnxruntime": "1.21.0",
+      "sha256_onnxruntime_x86_64": "6f4390621d1513435b636ac2ae61317a1bdf58a80435cbaabb787252321e3015"
+    },
+    {
+      "version": "1.9.1",
+      "sha256_apk": "295ff8edeaacd00a9d7805963272f93dbcc95e684300959b779859b86583641f",
+      "sha256_ocr_modelos_19_zip": "a960fa44c23303871786fc9fdbcedfdc45c877a657d308b0d963e87396861a59",
+      "sha256_app_imy": "d5e5f830ee5bcfbc5f14c6778d4a9e830237880cf4c45e2d14fd34fb32dced87",
+      "archivos": 45,
+      "onnx": 28,
+      "onnxruntime": "1.21.0",
+      "sha256_onnxruntime_x86_64": "6f4390621d1513435b636ac2ae61317a1bdf58a80435cbaabb787252321e3015"
+    }
+  ],
+  "sha256_conjunto_local": "8bade15e56d4651b7980a56ef3577729c4905d081dfa96118c0a3f4940c1abba",
+  "sha256_instrumentacion": "ddb4fb31dd7f8ebd1f23ba4d35709be376b7db14a7aa7cfc054aa70dc57e60bf",
+  "sha256_registro_19_original": "ab4e6a616904058b9faf01ff16e06b90be65774c1effe8dc2ce7cc8717cb4fa5",
+  "sha256_protocolo": "c18ae70228257d939229237fa9d1bd70d8a3c9047a0981e91d5b9d9c8a285a18",
+  "semillas": {
+    "42": [
+      42
+    ],
+    "123": [
+      123
+    ],
+    "2026": [
+      2026
+    ],
+    "all": [
+      42,
+      123,
+      2026
+    ]
+  },
+  "modos": [
+    "general",
+    "doble-cara"
+  ],
+  "pagina_comun": true,
+  "lotes": [
+    {
+      "sha256": "e56c0d74ee0ce0f6aae652ef8270d83963aed3662750bd7041e6c0d78045548a",
+      "paginas": 1,
+      "trabajadores": 1
+    },
+    {
+      "sha256": "84101408dfc285d6658e0215b7d8ee02052ed9b36eae176a38f837a378b541d4",
+      "paginas": 49,
+      "trabajadores": 3
+    }
+  ]
+}

@@ -23,7 +23,7 @@ El ensayo completo corresponde a la APK 1.9, con 50 fotos de Angelina y 60 imág
 
 ## Licencias y versión pública
 
-La versión de software [1.9.1-repro.3](https://doi.org/10.5281/zenodo.25316211) publica bajo **AGPL-3.0-only** el código propio y los pesos. Los avisos de los componentes de terceros se conservan junto al código que los usa. El conjunto sintético se distribuye por su DOI con licencia CC BY 4.0. La compilación autónoma requiere además los recursos de voz y traducción del manifiesto.
+La versión de software [1.9.1-repro.4](https://doi.org/10.5281/zenodo.25334924) publica bajo **AGPL-3.0-only** el código propio y los pesos. Los avisos de los componentes de terceros se conservan junto al código que los usa. El conjunto sintético se distribuye por su DOI con licencia CC BY 4.0. La compilación autónoma requiere además los recursos de voz y traducción del manifiesto.
 
 - [Pesos del estudio y del lector Android](estudio/modelos/README.md)
 - [Scripts y datos numéricos de las tablas y figuras](estudio/reproduccion/README.md)
@@ -31,7 +31,9 @@ La versión de software [1.9.1-repro.3](https://doi.org/10.5281/zenodo.25316211)
 
 ## Auditoría y reproducción del artículo
 
-La revisión 1.9.1-repro.3 añade la [validación de la alerta por documento](estudio/validacion_riesgo/README.md) y las Tablas S5–S8. Se puede verificar el AUROC y la puntuación de Brier sin fotografías. Se conservaron la aplicación y los pesos OCR de [1.9.1-repro.2](https://doi.org/10.5281/zenodo.25315242).
+La revisión 1.9.1-repro.4 incorpora la [ablación de semillas en Android 1.9](estudio/ablacion_android_19/README.md) de la Tabla S9. Incluye 400 lecturas de 50 fotografías, con los modelos de cada semilla y su combinación en dos modos. Para comprobar los recuentos y los seis contrastes sin fotos, ejecute `python -B estudio/ablacion_android_19/verificar.py` con Python 3.12. La comparación es retrospectiva. La aplicación y los pesos se conservan.
+
+La revisión [1.9.1-repro.3](https://doi.org/10.5281/zenodo.25316211) añade la [validación de la alerta por documento](estudio/validacion_riesgo/README.md) y las Tablas S5–S8. Se puede verificar el AUROC y la puntuación de Brier sin fotografías. Se conservaron la aplicación y los pesos OCR de [1.9.1-repro.2](https://doi.org/10.5281/zenodo.25315242).
 
 La revisión 1.9.1-repro.2 conserva los modelos y la aplicación de [1.9.1-repro.1](https://doi.org/10.5281/zenodo.25068120). Incorpora procedimientos y resultados de la revisión de diciembre. El análisis usa resultados archivados. No se entrenaron nuevos modelos.
 
