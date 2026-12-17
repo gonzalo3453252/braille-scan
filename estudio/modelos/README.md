@@ -10,3 +10,7 @@ Los pesos y los scripts propios de esta versión se publican con licencia **GNU 
 | conversion | Script histórico de exportación, definiciones de redes y comprobación numérica ONNX. |
 
 Los cuadernos del directorio estudio/cuadernos contienen el código de entrenamiento y el flujo de evaluación. Las configuraciones preservan las rutas originales de Colab. Usa los manifiestos y los repositorios de procedencia para reconstruir las entradas. Los recursos de terceros se rigen por sus propios avisos y licencias. [Fuentes y permisos](../licencias/Registro.md)
+
+## Detectores de puntos para escaneos a doble cara
+
+Las tres redes experimentales de Lab se documentan por separado en [Pesos de Lab](../lab_191/codigo/PESOS.md). Sus huellas se conservan en [fijado.json](../lab_191/codigo/fijado.json). El inventario de la aplicación estable 1.9.1 se mantiene sin cambios.

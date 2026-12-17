@@ -1,6 +1,6 @@
 # Braille Scan 1.9.1 Lab · Ensayo de lectura por tipo de entrada
 
-El código de la aplicación estable sigue en la carpeta android. Lab designa una rama experimental de la aplicación, evaluada localmente, y repro.5 identifica la revisión de los materiales de investigación.
+El código de la aplicación estable sigue en la carpeta android. Lab designa una rama experimental de la aplicación, evaluada localmente, y repro.6 incorpora los [tres detectores evaluados](codigo/PESOS.md) a los resultados de repro.5.
 
 ## Comprobar los resultados sin imágenes
 
@@ -46,7 +46,7 @@ El archivo SHA256.txt verifica los bytes, incluidos los finales de línea origin
 
 ## Repetición opcional de la inferencia en un directorio privado
 
-[Fuentes y condiciones documentadas](FUENTES.md). Antes de repetir con las fotografías, consultar la situación de cada conjunto. Esta carpeta no otorga permisos sobre material ajeno. Usar una copia privada, fuera del repositorio. Los archivos de datos originales y los nuevos pesos de Lab no se distribuyen. Los scripts se probaron con Python 3.12.16, NumPy 2.5.5, OpenCV 5.1.0, SciPy 1.18.1, RapidFuzz 3.14.7 y Pillow 13.0.0 en Windows. Fijar OPENBLAS_NUM_THREADS y OMP_NUM_THREADS a 1.
+[Fuentes y condiciones documentadas](FUENTES.md). Antes de repetir con las fotografías, consultar la situación de cada conjunto. Esta carpeta no otorga permisos sobre material ajeno. Usar una copia privada, fuera del repositorio. Los originales y la APK de Lab quedan fuera del depósito. Los tres archivos dot_*.npz y calib.json están en codigo. Se puede comprobar la integridad de los pesos con `python -B codigo/verificar_pesos.py` desde esta carpeta. Los scripts se probaron con Python 3.12.16, NumPy 2.5.5, OpenCV 5.1.0, SciPy 1.18.1, RapidFuzz 3.14.7 y Pillow 13.0.0 en Windows. Fijar OPENBLAS_NUM_THREADS y OMP_NUM_THREADS a 1.
 
 1. En codigo, ejecutar los siguientes comandos. El primero requiere las carpetas DSBI-master y de Iberoamericano v8 con data.yaml. Busca por huella las 805 entradas evaluables de las particiones. Genera referencias locales y, con la opción indicada, el ZIP privado para el emulador. La variante óptica y el control de simetría funcionan sin los pesos de Lab.
 
@@ -54,8 +54,8 @@ El archivo SHA256.txt verifica los bytes, incluidos los finales de línea origin
         python -B probar_optica.py refs.json
         python -B simetria.py
 
-2. Para entrenar el detector en local, los scripts de preparación y entrenamiento son study.py, train.py y fitib.py, en ese orden. El script ajustar.py reproduce la búsqueda de radio y umbral en 35 caras, con OpenCV en el desarrollo y Pillow en la evaluación. Los archivos dev*.npz, dot_*.npz, refs.json, rutas.json, externa.zip y los registros de inferencia deben permanecer en el entorno privado. La inferencia original usa el bloqueo de fijado.json. Si el entrenamiento local produce huellas distintas, registrar esa diferencia y tratarlo como una nueva ejecución.
-3. El directorio cambios_android se aplica sobre una copia separada del proyecto 1.9.1 con los recursos estables restaurados. Ejecutar python integrar.py RUTA_COPIA_ANDROID después del entrenamiento privado. La firma de desarrollo y las cachés de Gradle y Chaquopy son locales. La aplicación usa JDK 21, SDK y Build Tools 35, Gradle 8.9, Chaquopy con Python 3.10 y admite x86_64 y arm64-v8a. No se probó un teléfono físico.
+2. El entrenamiento es opcional. Para repetirlo en una copia aparte sin sobrescribir los pesos originales, los scripts de preparación y entrenamiento son study.py, train.py y fitib.py, en ese orden. El script ajustar.py reproduce la búsqueda de radio y umbral en 35 caras, con OpenCV en el desarrollo y Pillow en la evaluación. Los archivos dev*.npz, refs.json, rutas.json, externa.zip y los registros de inferencia deben permanecer en el entorno privado. La inferencia original usa el bloqueo de fijado.json. Si el entrenamiento local produce huellas distintas, registrar esa diferencia y tratarlo como una nueva ejecución.
+3. El directorio cambios_android se aplica sobre una copia separada del proyecto 1.9.1 con los recursos estables restaurados. Ejecutar python integrar.py RUTA_COPIA_ANDROID desde codigo, con los pesos publicados o con una réplica identificada por separado. La firma de desarrollo y las cachés de Gradle y Chaquopy son locales. La aplicación usa JDK 21, SDK y Build Tools 35, Gradle 8.9, Chaquopy con Python 3.10 y admite x86_64 y arm64-v8a. No se probó un teléfono físico.
 4. Para las pruebas en Android se empleó un emulador de solo lectura (puerto 5580, servidor ADB 5038, 6 núcleos, 4608 MB, modo avión, wifi y datos apagados, sin reenvíos inversos). Usar JAVA_HOME, ANDROID_HOME y ANDROID_USER_HOME para el entorno local. Las instrumentaciones se compilan con los build.ps1 en codigo, suite, suite2 y prueba. BRAILLE_TEST_STORE y BRAILLE_TEST_PASS identifican localmente la firma compatible. No guardar claves en el repositorio.
 5. Preparar las aplicaciones en el emulador aislado. La instrumentación de la versión estable lee /data/local/tmp/externa191.zip. La de Lab usa /sdcard/Android/data/pe.unmsm.braillescan.experiment191/files/externa191.zip. Copiar a esas rutas el archivo externa.zip solo en el emulador local y ejecutar en PowerShell.
 

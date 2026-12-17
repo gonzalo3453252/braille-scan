@@ -17,7 +17,9 @@ Braille Scan reconoce celdas braille de seis puntos en fotos de documentos. La a
 
 ## Evidencia del estudio
 
-La [revisión repro.5](estudio/lab_191/README.md) agrega el análisis local de 133 caras DSBI y 437 recortes iberoamericanos. Compárese la reserva de 98 caras, ya que 35 se usaron en el desarrollo del perfil de escáner. El CER micro fue del 1,72 % al especificar la cara y del 13,30 % al elegir siempre el frente. Para letras aisladas fue del 3,89 % con plantillas latinas y del 0,46 % con las equivalencias específicas de la colección. Ejecute `python -B estudio/lab_191/verificar.py` para reproducir los CER sin imágenes. La app estable sigue en 1.9.1. No se distribuyen la APK Lab ni sus nuevos pesos.
+La [revisión repro.5](estudio/lab_191/README.md) agrega el análisis local de 133 caras DSBI y 437 recortes iberoamericanos. Compárese la reserva de 98 caras, ya que 35 se usaron en el desarrollo del perfil de escáner. El CER micro fue del 1,72 % al especificar la cara y del 13,30 % al elegir siempre el frente. Para letras aisladas fue del 3,89 % con plantillas latinas y del 0,46 % con las equivalencias específicas de la colección. Ejecute `python -B estudio/lab_191/verificar.py` para reproducir los CER sin imágenes. La app estable sigue en 1.9.1. La APK de Lab se mantiene local.
+
+En **repro.6** se incorporan los [tres detectores de puntos de Lab](estudio/lab_191/codigo/PESOS.md) utilizados en esa evaluación. Las huellas coinciden con las de repro.5. Se puede comprobar con ~python -B estudio/lab_191/codigo/verificar_pesos.py~ y NumPy. La [consulta al equipo de DSBI](https://github.com/yeluo1994/DSBI/issues/3#issuecomment-7823723989) sobre entrenamiento y distribución sigue pendiente. La licencia del software no cubre el conjunto de datos.
 
 Ejecuta `python estudio/resumir_cer.py` para regenerar la tabla del ensayo Android 1.9. El CER micro suma las ediciones y las divide por el total de celdas; el CER macro promedia el CER por imagen positiva. Las imágenes vacías también se cuentan para medir falsas lecturas. El CSV de auditoría de Iberoamericano registra la sensibilidad al retirar los recortes de foto_47.
 
@@ -25,7 +27,7 @@ El ensayo completo corresponde a la APK 1.9, con 50 fotos de Angelina y 60 imág
 
 ## Licencias y versión pública
 
-La versión de software [1.9.1-repro.5](https://doi.org/10.5281/zenodo.25359286) publica bajo **AGPL-3.0-only** el código propio y los pesos. Los avisos de los componentes de terceros se conservan junto al código que los usa. El conjunto sintético se distribuye por su DOI con licencia CC BY 4.0. La compilación autónoma requiere además los recursos de voz y traducción del manifiesto.
+La versión de software [1.9.1-repro.6](https://doi.org/10.5281/zenodo.25362415) publica bajo **AGPL-3.0-only** el código propio y los pesos. Los avisos de los componentes de terceros se conservan junto al código que los usa. El conjunto sintético se distribuye por su DOI con licencia CC BY 4.0. La compilación autónoma requiere además los recursos de voz y traducción del manifiesto.
 
 - [Pesos del estudio y del lector Android](estudio/modelos/README.md)
 - [Scripts y datos numéricos de las tablas y figuras](estudio/reproduccion/README.md)
