@@ -23,8 +23,19 @@ El ensayo completo corresponde a la APK 1.9, con 50 fotos de Angelina y 60 imág
 
 ## Licencias y versión pública
 
-La versión de software **1.9.1-repro.1** publica bajo **AGPL-3.0-only** el código propio y los pesos. Los avisos de los componentes de terceros se conservan junto al código que los usa. El conjunto sintético se distribuye por su DOI con licencia CC BY 4.0. La compilación autónoma requiere además los recursos de voz y traducción del manifiesto.
+La versión de software **1.9.1-repro.2** publica bajo **AGPL-3.0-only** el código propio y los pesos. Los avisos de los componentes de terceros se conservan junto al código que los usa. El conjunto sintético se distribuye por su DOI con licencia CC BY 4.0. La compilación autónoma requiere además los recursos de voz y traducción del manifiesto.
 
 - [Pesos del estudio y del lector Android](estudio/modelos/README.md)
 - [Scripts y datos numéricos de las tablas y figuras](estudio/reproduccion/README.md)
 - [Texto íntegro de la licencia GNU AGPL 3.0](LICENSE)
+
+## Auditoría y reproducción del artículo
+
+La revisión 1.9.1-repro.2 conserva los modelos y la aplicación de [1.9.1-repro.1](https://doi.org/10.5281/zenodo.25068120). Incorpora procedimientos y resultados de la revisión de diciembre. El análisis usa resultados archivados. No se entrenaron nuevos modelos.
+
+- [Particiones, identificadores, auditoría de 116 pares y cotejo con los 15 históricos](estudio/trazabilidad_12dic/README.md)
+- [CER por etapa y por semilla en las mismas 50 fotografías](estudio/trazabilidad_12dic/etapas_general_resumen.csv)
+- [Ajuste de los componentes de fotografía, zoom y recuperación](estudio/ajuste_fotografico/README.md)
+- [Procedencia, modificaciones y licencias](estudio/licencias/Registro.md)
+
+Usamos Angelina Braille Images Dataset v1.1, de Ilya G. Ovodov, bajo [CC BY 4.0](https://github.com/IlyaOvodov/AngelinaDataset/blob/19cbd5ded7899d7daf82559b67c95d9e8f2b7a63/LICENSE). Se modificaron las particiones y se procesaron recortes localmente. DSBI, de Li y colaboradores, se usó exclusivamente para evaluación externa. Esta entrega excluye las fotografías y anotaciones originales de ambos conjuntos.

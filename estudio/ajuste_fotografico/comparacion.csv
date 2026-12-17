@@ -1,0 +1,10 @@
+etapa,semilla,casos,error_absoluto_maximo,atol,rtol,resultado
+foto,42,2,2.86102295e-06,0.0006,0.0015,OK
+zoom_foto,42,2,9.53674316e-06,0.0006,0.0015,OK
+recuperacion,42,2,3.81469727e-06,0.0006,0.0015,OK
+foto,123,2,3.33786011e-06,0.0006,0.0015,OK
+zoom_foto,123,2,1.90734863e-05,0.0006,0.0015,OK
+recuperacion,123,2,4.76837158e-06,0.0006,0.0015,OK
+foto,2026,2,3.09944153e-06,0.0006,0.0015,OK
+zoom_foto,2026,2,1.90734863e-05,0.0006,0.0015,OK
+recuperacion,2026,2,3.51667404e-06,0.0006,0.0015,OK
