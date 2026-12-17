@@ -1,0 +1,28 @@
+{
+  "muestra": "48 páginas de ajuste de Angelina, 25 grupos. No acceder al archivo de prueba ni a la carpeta uploaded.",
+  "origen": "Archivos de Braille Scan 1.9.1-repro.2. Reanálisis exploratorio, posterior al diagnóstico de la validación original.",
+  "objetivo": "CER original del OCR E6 semilla 42 estrictamente mayor al 5 %. El objetivo original no cambia al generar señales.",
+  "criterio": "AUROC agrupada sobre las mismas 48 páginas, una predicción por página reservando el grupo completo. Informar también Brier, AURC y resultados del análisis anidado. Contraste de AUROC con la selección anidada anterior.",
+  "principal": "Inestabilidad de la secuencia, media de las cuatro distancias de Levenshtein normalizadas frente a la lectura a escala 1 y umbral 0,60. Vistas con escalas 0,90 y 1,10, y dos vistas a escala 1 con umbrales 0,35 y 0,80. Denominador igual a la mayor longitud del par o uno. Sin usar referencias en la extracción.",
+  "supervisado": "Comparar por Brier interno, con el mismo protocolo anidado de 25 por 24 grupos y reajuste de escala, las alternativas Confianza, Estabilidad, Puntos y Mixta. Regresión logística L2 con C=1. Elegir la regla para uso posterior solo con las 48 páginas.",
+  "alternativas": {
+    "Confianza": [
+      "conf_media",
+      "conf_p10",
+      "fraccion_patron_vacio"
+    ],
+    "Estabilidad": [
+      "inestabilidad"
+    ],
+    "Puntos": [
+      "ambiguedad"
+    ],
+    "Mixta": [
+      "inestabilidad",
+      "ambiguedad",
+      "conf_media"
+    ]
+  },
+  "ambiguedad": "Promedio por celda de 1 menos el producto de las seis probabilidades máximas de cada punto, presente o ausente. Es una señal de incertidumbre, no una tasa observada.",
+  "sensibilidad": "Calcular AUROC al omitir por separado los dos grupos más grandes y el contraste por 10000 remuestreos pareados de grupo, sin reajuste, semilla 42. No usar estos resultados para elegir los parámetros."
+}

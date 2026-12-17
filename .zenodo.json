@@ -1,15 +1,33 @@
 {
   "title": "Braille Scan: software, pesos y reproducción del estudio",
-  "description": "Versión reproducible de Braille Scan para reconocer secuencias de celdas braille. Contiene el código Android 1.9.1, los cuadernos de entrenamiento, pesos PyTorch y ONNX verificados, configuraciones y scripts para reconstruir las tablas y figuras a partir de los resultados archivados.",
+  "description": "<p>Braille Scan 1.9.1-repro.3 incorpora los scripts y resultados de la validación por documento de la alerta de CER superior al 5 % (Tablas S5–S8). Incluye la reproducción de 16 regresiones, las predicciones seudonimizadas, los intervalos por remuestreo y el modelo de estabilidad de la lectura. En 48 páginas de 25 grupos, el AUROC de la selección anidada pasó de 0,560 a 0,711. El modelo fijado obtuvo 0,900 en 50 fotos históricas excluidas del ajuste de la alerta. La comparación es retrospectiva. Esas fotos sí orientaron reglas de Android. El lector y sus pesos OCR se conservan.</p>\n<p>Braille Scan 1.9.1-repro.3 adds scripts and results for the document-level validation of a page risk alert for CER above 5% (Tables S5–S8). It includes 16 replicated regressions, pseudonymized predictions, bootstrap intervals and the fitted reading stability model. Nested selection AUROC increased from 0.560 to 0.711 on 48 pages in 25 groups. The fixed model achieved 0.900 on 50 historical photographs excluded from alert fitting. These photographs previously informed Android reading rules. The evaluation is retrospective. The Android reader and OCR weights are unchanged.</p>\n<p>El código propio y los pesos se distribuyen bajo AGPL-3.0-only. Angelina Braille Images Dataset v1.1, Ilya G. Ovodov (https://github.com/IlyaOvodov/AngelinaDataset), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Se reagruparon documentos y se calcularon señales, predicciones y errores por página. DSBI (Li et al., 2018, https://doi.org/10.1145/3301506.3301532) se utilizó únicamente en la evaluación externa del OCR. El archivo excluye imágenes y anotaciones originales de Angelina y DSBI. Original images and annotations from both datasets are excluded.</p>\n<p>Software https://github.com/gonzalo3453252/braille-scan/tree/v1.9.1-repro.3</p>\n<p>Datos sintéticos / Synthetic data https://doi.org/10.5281/zenodo.25067034</p>",
   "upload_type": "software",
   "creators": [
-    {"name": "Calero Falcon, Gonzalo Manuel"},
-    {"name": "Huanacuni Gomez, Jean Carlos"}
+    {
+      "name": "Calero Falcon, Gonzalo Manuel"
+    },
+    {
+      "name": "Huanacuni Gomez, Jean Carlos"
+    }
   ],
   "license": "agpl-3.0-only",
-  "version": "1.9.1-repro.1",
-  "keywords": ["braille", "OCR", "Android", "accesibilidad", "reproducibilidad"],
+  "version": "1.9.1-repro.3",
+  "keywords": [
+    "Braille Recognition",
+    "Optical Character Recognition (OCR)",
+    "Computer Vision",
+    "Assistive Technology",
+    "Accessibility",
+    "Deep Learning",
+    "Spanish Braille",
+    "Synthetic Dataset",
+    "Android"
+  ],
   "related_identifiers": [
-    {"identifier": "10.5281/zenodo.25067034", "relation": "isSupplementedBy", "resource_type": "dataset"}
+    {
+      "identifier": "10.5281/zenodo.25067034",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    }
   ]
 }

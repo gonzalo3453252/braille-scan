@@ -1,0 +1,23 @@
+{
+  "protocolo_sha256": "a6c902c1e2bfa7d6bf1406781921a78d35c3ccd251d259b2776e93856be4ff24",
+  "ajuste_sha256": "3a95d9751212bb35bfee4b9d1bc1dd6947dba4f09d7086fce52ea00160cfda23",
+  "seleccion": "Confianza",
+  "variables": [
+    "conf_media",
+    "conf_p10",
+    "fraccion_patron_vacio"
+  ],
+  "C": 1.0,
+  "evento_CER_mayor_que": 5,
+  "grupos_externos": 25,
+  "grupos_internos": 24,
+  "frecuencias": {
+    "Confianza": 24,
+    "Geometría": 0,
+    "Calidad": 0,
+    "Combinada": 1
+  },
+  "scikit_learn": "1.6.1",
+  "numpy": "2.5.5",
+  "pandas": "3.0.1"
+}

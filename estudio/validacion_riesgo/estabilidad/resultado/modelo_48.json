@@ -1,0 +1,34 @@
+{
+  "nombre": "Estabilidad",
+  "columnas": [
+    "inestabilidad"
+  ],
+  "media": [
+    0.03684822872299876
+  ],
+  "escala": [
+    0.032971821513294336
+  ],
+  "coeficientes": [
+    1.5920049031007546
+  ],
+  "intercepto": -1.2406260273128118,
+  "clase": "CER E6 semilla 42 superior a 5 %",
+  "validez": "Exploratoria. Ajustado con las 48 páginas. Sin validación externa.",
+  "criterio": "Mínimo Brier de exclusión de grupo, 25 grupos",
+  "frecuencias": {
+    "Estabilidad": 23,
+    "Mixta": 2
+  },
+  "versiones": [
+    "2.5.5",
+    "3.0.1",
+    "1.6.1"
+  ],
+  "huellas": {
+    "ajuste_48.csv": "3a95d9751212bb35bfee4b9d1bc1dd6947dba4f09d7086fce52ea00160cfda23",
+    "visuales_48.csv": "bba619ffbcf1dcd135ec4eb8354908ae1f7f47de8a85279449d8a68bdf80a7db",
+    "base_48.csv": "863b46763973d0bc40a741b8827083497efc292d0e39b75fcf403a0ed6c4977d",
+    "plan.json": "9d4d13838ebd3161c3d41ae52c92948edf1566b2a4857392a3b63155a18ede27"
+  }
+}

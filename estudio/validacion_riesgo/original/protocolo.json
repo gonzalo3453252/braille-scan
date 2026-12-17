@@ -1,0 +1,19 @@
+{
+  "origen": "Braille Scan 1.9.1-repro.2, DOI 10.5281/zenodo.25315242",
+  "tipo": "Reanálisis retrospectivo del piloto de riesgo. El protocolo fija esta repetición, no se registró prospectivamente.",
+  "umbral_CER": 5,
+  "criterio": "Menor puntuación de Brier por página en predicciones fuera de grupo. Los empates se resuelven según el orden del cuaderno 10.",
+  "orden": [
+    "Confianza",
+    "Geometría",
+    "Calidad",
+    "Combinada"
+  ],
+  "regularizacion_L2_C": 1,
+  "semilla": 42,
+  "pliegues_externos": 25,
+  "pliegues_internos": 24,
+  "seleccion": "Excluir un grupo completo en cada ronda. Seleccionar dentro de los otros 24 mediante exclusión sucesiva de otro grupo. Volver a elegir en los 25 grupos antes de puntuar la prueba histórica. Reestimar el escalado en cada ajuste.",
+  "comparacion": "Combinada menos Confianza en las mismas 50 páginas. Intervalos percentiles del 95 % con 1200 remuestreos pareados por grupo. Los intervalos condicionan a los modelos ajustados.",
+  "cuaderno_sha256_lf": "da3f6c1a902d530b16e1564ea66963b29551888d2f2cee693a2dd362b137ab27"
+}
